@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fy-earth-kz"
+version = "0.1.0"
+description = "Download FengYun-4B / FengYun-3 products for Central Asia from FengYun Earth and turn them into Kazakhstan-scale animations"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = ["Pillow>=9.0"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+fy-earth = "fy_earth_kz.cli:main"
